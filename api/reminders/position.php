@@ -1,0 +1,1 @@
+<?php require_once dirname(__DIR__).'/_bootstrap.php'; require_once ROOT_PATH.'/app/services/ReminderService.php'; validate_csrf(); api_run(function(){ $d=request_data(); (new ReminderService())->updatePosition(clean_text($d['id']??'',36),current_user_id(),(int)($d['x']??0),(int)($d['y']??0),(int)($d['z']??0));json_response(true,'Position saved.'); });

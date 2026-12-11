@@ -1,0 +1,1 @@
+<?php require_once dirname(__DIR__).'/_bootstrap.php'; validate_csrf(); api_run(function(){$d=request_data();db()->prepare('INSERT INTO notification_preferences(user_id,browser_enabled) VALUES(?,?) ON DUPLICATE KEY UPDATE browser_enabled=VALUES(browser_enabled)')->execute([current_user_id(),!empty($d['enabled'])?1:0]);json_response(true,'Notification preferences saved.');});

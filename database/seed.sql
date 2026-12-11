@@ -1,0 +1,3 @@
+USE boarding;
+INSERT IGNORE INTO categories (id,user_id,name,slug,color,is_builtin) VALUES
+('10000000-0000-4000-8000-000000000001',NULL,'Personal','personal','#8b5cf6',1),('10000000-0000-4000-8000-000000000002',NULL,'Study','study','#3b82f6',1),('10000000-0000-4000-8000-000000000003',NULL,'Work','work','#f97316',1),('10000000-0000-4000-8000-000000000004',NULL,'Health','health','#10b981',1),('10000000-0000-4000-8000-000000000005',NULL,'Finance','finance','#eab308',1),('10000000-0000-4000-8000-000000000006',NULL,'Other','other','#64748b',1);

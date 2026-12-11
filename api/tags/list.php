@@ -1,0 +1,1 @@
+<?php require_once dirname(__DIR__).'/_bootstrap.php'; api_run(function(){$s=db()->prepare('SELECT id,name FROM tags WHERE user_id=? ORDER BY name');$s->execute([current_user_id()]);json_response(true,'Tags loaded.',$s->fetchAll());});

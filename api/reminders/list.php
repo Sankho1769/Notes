@@ -1,0 +1,1 @@
+<?php require_once dirname(__DIR__).'/_bootstrap.php'; require_once ROOT_PATH.'/app/repositories/ReminderRepository.php'; api_run(fn()=>json_response(true,'Reminders loaded.',(new ReminderRepository())->list(current_user_id(),$_GET)));

@@ -1,0 +1,1 @@
+<?php require_once dirname(__DIR__).'/_bootstrap.php'; api_run(function(){$s=db()->prepare('SELECT id,name,color FROM categories WHERE user_id IS NULL OR user_id=? ORDER BY user_id IS NULL DESC,name');$s->execute([current_user_id()]);json_response(true,'Categories loaded.',$s->fetchAll());});

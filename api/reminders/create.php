@@ -1,0 +1,1 @@
+<?php require_once dirname(__DIR__).'/_bootstrap.php'; require_once ROOT_PATH.'/app/services/ReminderService.php'; validate_csrf(); api_run(function(){ $id=(new ReminderService())->create(current_user_id(),request_data()); json_response(true,'Reminder created successfully',['id'=>$id],201); });

@@ -1,0 +1,31 @@
+[07-Sep-2026 04:42:11 UTC] PHP Warning:  session_start(): open(C:\xampp\tmp\sess_v6hj73p7umu7bnvsafam028uca, O_RDWR) failed: Permission denied (13) in C:\Users\hp\Documents\Codex\2026-09-07\https-meet-google-com-nhj-qymi\app\config\session.php on line 7
+[07-Sep-2026 04:42:11 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: C:\xampp\tmp) in C:\Users\hp\Documents\Codex\2026-09-07\https-meet-google-com-nhj-qymi\app\config\session.php on line 7
+[07-Sep-2026 14:50:18 UTC] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'action' in 'field list'
+[07-Sep-2026 14:58:00 UTC] Password reset requested for user 0ed36caf-fa05-41e3-be3e-b5a3b301fd1d
+[07-Sep-2026 14:58:48 UTC] Password reset requested for user 0ed36caf-fa05-41e3-be3e-b5a3b301fd1d
+[07-Sep-2026 15:00:48 UTC] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'action' in 'field list'
+[07-Sep-2026 15:06:49 UTC] SQLSTATE[42S22]: Column not found: 1054 Unknown column 'action' in 'field list'
+[07-Sep-2026 15:06:49 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'full_name' in 'field list' in C:\xampp\htdocs\Notes\app\helpers\auth.php:4
+Stack trace:
+#0 C:\xampp\htdocs\Notes\app\helpers\auth.php(4): PDO->prepare('SELECT id,full_...')
+#1 C:\xampp\htdocs\Notes\app\helpers\auth.php(5): current_user()
+#2 C:\xampp\htdocs\Notes\public\_layout.php(1): require_auth()
+#3 C:\xampp\htdocs\Notes\public\dashboard.php(1): require('C:\\xampp\\htdocs...')
+#4 {main}
+  thrown in C:\xampp\htdocs\Notes\app\helpers\auth.php on line 4
+[07-Sep-2026 15:06:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'full_name' in 'field list' in C:\xampp\htdocs\Notes\app\helpers\auth.php:4
+Stack trace:
+#0 C:\xampp\htdocs\Notes\app\helpers\auth.php(4): PDO->prepare('SELECT id,full_...')
+#1 C:\xampp\htdocs\Notes\app\helpers\auth.php(5): current_user()
+#2 C:\xampp\htdocs\Notes\public\_layout.php(1): require_auth()
+#3 C:\xampp\htdocs\Notes\public\dashboard.php(1): require('C:\\xampp\\htdocs...')
+#4 {main}
+  thrown in C:\xampp\htdocs\Notes\app\helpers\auth.php on line 4
+[07-Sep-2026 15:07:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'full_name' in 'field list' in C:\xampp\htdocs\Notes\app\helpers\auth.php:4
+Stack trace:
+#0 C:\xampp\htdocs\Notes\app\helpers\auth.php(4): PDO->prepare('SELECT id,full_...')
+#1 C:\xampp\htdocs\Notes\app\helpers\auth.php(6): current_user()
+#2 C:\xampp\htdocs\Notes\public\login.php(5): require_guest()
+#3 {main}
+  thrown in C:\xampp\htdocs\Notes\app\helpers\auth.php on line 4
+[08-Sep-2026 04:38:12 UTC] SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'codex-stability-47f1475eaf22@example.test' for key 'uq_users_email'
